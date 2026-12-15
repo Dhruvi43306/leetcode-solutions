@@ -125,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/Dhruvi43306/leetcode-solutions/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0131-palindrome-partitioning](https://github.com/Dhruvi43306/leetcode-solutions/tree/master/0131-palindrome-partitioning) |
 | [0152-maximum-product-subarray](https://github.com/Dhruvi43306/leetcode-solutions/tree/master/0152-maximum-product-subarray) |
+| [0338-counting-bits](https://github.com/Dhruvi43306/leetcode-solutions/tree/master/0338-counting-bits) |
 | [0509-fibonacci-number](https://github.com/Dhruvi43306/leetcode-solutions/tree/master/0509-fibonacci-number) |
 ## Sliding Window
 |  |
@@ -178,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/Dhruvi43306/leetcode-solutions/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/Dhruvi43306/leetcode-solutions/tree/master/0136-single-number) |
 | [0191-number-of-1-bits](https://github.com/Dhruvi43306/leetcode-solutions/tree/master/0191-number-of-1-bits) |
+| [0338-counting-bits](https://github.com/Dhruvi43306/leetcode-solutions/tree/master/0338-counting-bits) |
 ## Recursion
 |  |
 | ------- |
