@@ -186,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/Dhruvi43306/leetcode-solutions/tree/master/0231-power-of-two) |
 | [0338-counting-bits](https://github.com/Dhruvi43306/leetcode-solutions/tree/master/0338-counting-bits) |
 | [0371-sum-of-two-integers](https://github.com/Dhruvi43306/leetcode-solutions/tree/master/0371-sum-of-two-integers) |
+| [0461-hamming-distance](https://github.com/Dhruvi43306/leetcode-solutions/tree/master/0461-hamming-distance) |
 | [0476-number-complement](https://github.com/Dhruvi43306/leetcode-solutions/tree/master/0476-number-complement) |
 ## Recursion
 |  |
